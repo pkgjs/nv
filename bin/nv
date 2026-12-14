@@ -1,10 +1,13 @@
 #!/usr/bin/env node
 const nv = require('../index')
+const yargs = require('yargs')
+const { hideBin } = require('yargs/helpers')
 
 // eslint-disable-next-line no-unused-expressions
-require('yargs')
+yargs(hideBin(process.argv))
   .command({
-    command: ['ls [versions...]', 'show [versions...]'],
+    command: 'ls [versions...]',
+    aliases: ['show'],
     desc: 'List Node.js versions',
     builder: (yargs) => {
       yargs.default('versions', 'lts_active')
@@ -57,4 +60,4 @@ require('yargs')
     }
   })
   .demandCommand()
-  .argv
+  .parse()

@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "semver": "^7.1.1",
-    "yargs": "^16.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.11",
@@ -51,6 +51,6 @@
     "nv": "./bin/nv"
   },
   "engines": {
-    "node": "^20 || ^22 || >24"
+    "node": "^20 || ^22 || ^24 || >=26"
   }
 }
